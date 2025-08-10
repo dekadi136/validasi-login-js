@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <title>Form Validation</title>
+  </head>
+  <body class="bg-primary">
+    <div class="container">
+      <div
+        class="row d-flex align-items-center justify-content-center min-vh-100"
+      >
+        <div class="col-md-5">
+          <div class="card bg-white border">
+            <div class="card-body p-5">
+              <h2 class="text-center text-dark md-5">Form Validation</h2>
+              <form action="sucess.html" id="form">
+                <div class="form-group mb-3 full-name">
+                  <label for="full-name">Full name : </label>
+                  <input
+                    id="full-name"
+                    class="form-control shadow-none"
+                    type="text"
+                  />
+                </div>
+                <div class="form-group mb-3 email">
+                  <label for="email">Email : </label>
+                  <input
+                    id="email"
+                    class="form-control shadow-none"
+                    type="text"
+                  />
+                </div>
+                <div class="form-group mb-3 password">
+                  <label for="password">Password : </label>
+                  <input
+                    id="password"
+                    class="form-control shadow-none"
+                    type="password"
+                  />
+                </div>
+                <div class="form-group mb-3 birth-date">
+                  <label for="date">Tanggal lahir : </label>
+                  <input
+                    id="birth-date"
+                    class="form-control shadow-none"
+                    type="date"
+                  />
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                  Submit
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
